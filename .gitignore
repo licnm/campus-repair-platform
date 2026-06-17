@@ -1,0 +1,43 @@
+# === JAR 包 ===
+*.jar
+
+# === Word/文档 ===
+*.docx
+*.doc
+*.pdf
+
+# === 临时文件 ===
+~$*
+*.tmp
+*.bak
+
+# === 前端 ===
+node_modules/
+dist/
+.env.local
+.env.*.local
+*.log
+npm-debug.log*
+
+# === 后端 ===
+target/
+*.class
+*.jar
+!src/main/resources/static/**/*.jar
+
+# === IDE ===
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+*.swp
+*.swo
+*~
+
+# === 系统 ===
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.zip
